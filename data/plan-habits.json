@@ -228,8 +228,15 @@
     "done": false,
     "completedAt": null,
     "summary": "",
-    "checkIns": [],
+    "checkIns": [
+      {
+        "id": "mxfsgpgvv5u8dv",
+        "date": "2026-12-01",
+        "note": "用老妈的账号搞定了新号",
+        "createdAt": 1796800228591
+      }
+    ],
     "createdAt": 1796800207307,
-    "updatedAt": 1796800207307
+    "updatedAt": 1796800228591
   }
 ]
