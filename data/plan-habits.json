@@ -220,5 +220,16 @@
     ],
     "createdAt": 1796800158773,
     "updatedAt": 1796800171340
+  },
+  {
+    "id": "mxfsg91nrhjcds",
+    "name": "小红书-专业号运营（每周1-2篇）",
+    "archived": false,
+    "done": false,
+    "completedAt": null,
+    "summary": "",
+    "checkIns": [],
+    "createdAt": 1796800207307,
+    "updatedAt": 1796800207307
   }
 ]
