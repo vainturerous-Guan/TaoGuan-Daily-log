@@ -210,8 +210,15 @@
     "done": false,
     "completedAt": null,
     "summary": "",
-    "checkIns": [],
+    "checkIns": [
+      {
+        "id": "mxfsfhak40q6ey",
+        "date": "2026-12-09",
+        "note": "今日重启！打旧卡，建新计划",
+        "createdAt": 1796800171340
+      }
+    ],
     "createdAt": 1796800158773,
-    "updatedAt": 1796800158773
+    "updatedAt": 1796800171340
   }
 ]
